@@ -42,7 +42,7 @@
    }
   },
   "/tpex_mainboard_quotes": {
-   "rows": 1022,
+   "rows": 1023,
    "keys": [
     "Date",
     "SecuritiesCompanyCode",
@@ -62,26 +62,26 @@
     "NextLimitDown"
    ],
    "sample": {
-    "Date": "1151130",
+    "Date": "1151203",
     "SecuritiesCompanyCode": "00411A",
     "CompanyName": "主動統一前沿科技",
-    "Close": "8.48",
-    "Change": "+0.17",
-    "Open": "8.37",
-    "High": "8.51",
-    "Low": "8.37",
-    "TradingShares": "5396000",
-    "TransactionAmount": "45621970",
-    "TransactionNumber": "409",
-    "LatestBidPrice": "8.48",
-    "LatesAskPrice": "8.49",
-    "Capitals": "483076000",
+    "Close": "9.21",
+    "Change": "+0.39",
+    "Open": "8.95",
+    "High": "9.23",
+    "Low": "8.94",
+    "TradingShares": "16272000",
+    "TransactionAmount": "148851470",
+    "TransactionNumber": "730",
+    "LatestBidPrice": "9.21",
+    "LatesAskPrice": "9.22",
+    "Capitals": "483576000",
     "NextLimitUp": "9999.95",
     "NextLimitDown": "0.01"
    }
   },
   "/mopsfin_t187ap37_O": {
-   "rows": 17297,
+   "rows": 16814,
    "keys": [
     "出表日期",
     "權證代號",
@@ -105,7 +105,7 @@
     "備註"
    ],
    "sample": {
-    "出表日期": "1151130",
+    "出表日期": "1151202",
     "權證代號": "700019",
     "權證簡稱": "宏捷科統一5C購01",
     "權證類型": "認購",
@@ -128,7 +128,7 @@
    }
   },
   "/tpex_warrant_daily_quts": {
-   "rows": 12678,
+   "rows": 12743,
    "keys": [
     "Date",
     "Code",
@@ -147,7 +147,7 @@
     "UnderlyingStock PriceChange"
    ],
    "sample": {
-    "Date": "1151130",
+    "Date": "1151203",
     "Code": "72572U",
     "Name": "精測群益62售01",
     "Open": "",
@@ -160,8 +160,8 @@
     "TradeValue": "0",
     "UnderlyingStockCode": "6510",
     "UnderlyingStock": "精測",
-    "UnderlyingStockClosePrice": "2605",
-    "UnderlyingStock PriceChange": "235.00"
+    "UnderlyingStockClosePrice": "2820",
+    "UnderlyingStock PriceChange": "120.00"
    }
   },
   "https://www.tpex.org.tw/www/zh-tw/afterTrading/otc": {
@@ -188,23 +188,23 @@
       "次日漲停價 ",
       "次日跌停價"
      ],
-     "rows": 13700,
+     "rows": 13766,
      "first": [
       "00411A",
       "主動統一前沿科技",
-      "8.48",
-      "+0.17",
-      "8.37",
-      "8.51",
-      "8.37",
-      "5,396,000",
-      "45,621,970",
-      "409",
-      "8.48",
-      "59",
-      "8.49",
-      "9",
-      "483,076,000",
+      "9.21",
+      "+0.39",
+      "8.95",
+      "9.23",
+      "8.94",
+      "16,272,000",
+      "148,851,470",
+      "730",
+      "9.21",
+      "37",
+      "9.22",
+      "449",
+      "483,576,000",
       "9,999.95",
       "0.01"
      ]
@@ -213,5 +213,5 @@
   }
  },
  "notes": [],
- "asof": "2026-11-30"
+ "asof": "2026-12-03"
 }
