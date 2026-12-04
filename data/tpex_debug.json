@@ -62,26 +62,26 @@
     "NextLimitDown"
    ],
    "sample": {
-    "Date": "1151203",
+    "Date": "1151204",
     "SecuritiesCompanyCode": "00411A",
     "CompanyName": "主動統一前沿科技",
-    "Close": "9.21",
-    "Change": "+0.39",
-    "Open": "8.95",
-    "High": "9.23",
-    "Low": "8.94",
-    "TradingShares": "16272000",
-    "TransactionAmount": "148851470",
-    "TransactionNumber": "730",
-    "LatestBidPrice": "9.21",
-    "LatesAskPrice": "9.22",
-    "Capitals": "483576000",
+    "Close": "9.11",
+    "Change": "-0.10",
+    "Open": "9.35",
+    "High": "9.49",
+    "Low": "9.11",
+    "TradingShares": "13253000",
+    "TransactionAmount": "123034990",
+    "TransactionNumber": "807",
+    "LatestBidPrice": "9.11",
+    "LatesAskPrice": "9.12",
+    "Capitals": "490576000",
     "NextLimitUp": "9999.95",
     "NextLimitDown": "0.01"
    }
   },
   "/mopsfin_t187ap37_O": {
-   "rows": 16814,
+   "rows": 14683,
    "keys": [
     "出表日期",
     "權證代號",
@@ -105,7 +105,7 @@
     "備註"
    ],
    "sample": {
-    "出表日期": "1151202",
+    "出表日期": "1151204",
     "權證代號": "700019",
     "權證簡稱": "宏捷科統一5C購01",
     "權證類型": "認購",
@@ -128,7 +128,7 @@
    }
   },
   "/tpex_warrant_daily_quts": {
-   "rows": 12743,
+   "rows": 12696,
    "keys": [
     "Date",
     "Code",
@@ -147,7 +147,7 @@
     "UnderlyingStock PriceChange"
    ],
    "sample": {
-    "Date": "1151203",
+    "Date": "1151204",
     "Code": "72572U",
     "Name": "精測群益62售01",
     "Open": "",
@@ -160,8 +160,8 @@
     "TradeValue": "0",
     "UnderlyingStockCode": "6510",
     "UnderlyingStock": "精測",
-    "UnderlyingStockClosePrice": "2820",
-    "UnderlyingStock PriceChange": "120.00"
+    "UnderlyingStockClosePrice": "2635",
+    "UnderlyingStock PriceChange": "185.00"
    }
   },
   "https://www.tpex.org.tw/www/zh-tw/afterTrading/otc": {
@@ -188,23 +188,23 @@
       "次日漲停價 ",
       "次日跌停價"
      ],
-     "rows": 13766,
+     "rows": 13719,
      "first": [
       "00411A",
       "主動統一前沿科技",
-      "9.21",
-      "+0.39",
-      "8.95",
-      "9.23",
-      "8.94",
-      "16,272,000",
-      "148,851,470",
-      "730",
-      "9.21",
-      "37",
-      "9.22",
-      "449",
-      "483,576,000",
+      "9.11",
+      "-0.10",
+      "9.35",
+      "9.49",
+      "9.11",
+      "13,253,000",
+      "123,034,990",
+      "807",
+      "9.11",
+      "196",
+      "9.12",
+      "501",
+      "490,576,000",
       "9,999.95",
       "0.01"
      ]
@@ -213,5 +213,5 @@
   }
  },
  "notes": [],
- "asof": "2026-12-03"
+ "asof": "2026-12-04"
 }
