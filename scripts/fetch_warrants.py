@@ -84,7 +84,10 @@ def _record(url: str, data=None, err=None):
 _CACHE: dict = {}
 
 
-def get_json(url: str, params: dict | None = None, retries: int = 3):
+RETRY_WAIT = [10, 30, 60, 120]  # 每次失敗後等待的秒數；交易所偶爾短暫無回應，拉長間隔比較容易等到恢復
+
+
+def get_json(url: str, params: dict | None = None, retries: int = 5):
     import requests  # 只有抓真實資料時才需要
 
     key = (url, json.dumps(params, sort_keys=True))
@@ -92,8 +95,11 @@ def get_json(url: str, params: dict | None = None, retries: int = 3):
         return _CACHE[key]
     last = None
     for i in range(retries):
+        if i:
+            time.sleep(RETRY_WAIT[min(i - 1, len(RETRY_WAIT) - 1)])
         try:
-            r = requests.get(url, params=params, headers=HEADERS, timeout=60)
+            # (連線逾時, 讀取逾時)：連不上就快點重試，大檔案讀取給比較久
+            r = requests.get(url, params=params, headers=HEADERS, timeout=(15, 60))
             r.raise_for_status()
             data = r.json()
             _record(url, data=data)
@@ -103,7 +109,6 @@ def get_json(url: str, params: dict | None = None, retries: int = 3):
         except Exception as e:  # noqa: BLE001
             last = e
             log(f"  第 {i + 1} 次失敗：{url} → {e}")
-            time.sleep(3 * (i + 1))
     _record(url, err=last)
     raise RuntimeError(f"無法取得 {url}: {last}")
 
@@ -395,8 +400,11 @@ def fetch_tpex_web_bidask(date: dt.date) -> dict[str, dict]:
 
 
 def latest_twse_quotes() -> tuple[dt.date, dict]:
-    today = dt.datetime.now(TZ).date()
-    for back in range(0, 10):
+    now = dt.datetime.now(TZ)
+    today = now.date()
+    # 下午 3 點前當天的盤後資料還沒出來，直接從前一個交易日找，少打一次交易所
+    start = 0 if now.hour >= 15 else 1
+    for back in range(start, 10):
         d = today - dt.timedelta(days=back)
         if d.weekday() >= 5:
             continue
@@ -491,8 +499,20 @@ def write_output(rows: list[list], asof: dt.date, demo: bool = False, notes: lis
     log(f"已寫入 {OUT}（{len(rows)} 檔，{OUT.stat().st_size / 1024:.0f} KB）")
 
 
+def already_up_to_date(asof: dt.date) -> bool:
+    """排程一天會跑好幾次：這一天的資料已經完整抓過，就不用再抓、也不產生新的 commit。"""
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return False
+    return old.get("asof") == asof.isoformat() and not old.get("demo") and not old.get("notes")
+
+
 def run_live():
     asof, tw_quotes = latest_twse_quotes()
+    if already_up_to_date(asof):
+        log(f"{asof} 的資料已經是最新且完整，這次不更新")
+        return
     time.sleep(3)
     tw_under = fetch_twse_underlying(asof)
     rows = build_rows("TWSE", fetch_basic("TWSE"), tw_quotes, tw_under, asof)

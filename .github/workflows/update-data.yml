@@ -2,8 +2,12 @@ name: 更新權證資料
 
 on:
   schedule:
-    # 週一到週五 台灣時間 18:20（UTC 10:20），等交易所盤後資料出齊
+    # GitHub 的排程常延遲好幾個小時、偶爾整次沒跑，所以一天排三次互相補位。
+    # 當天資料已經完整抓過時，程式會直接結束、不產生 commit。
+    # 台灣時間 18:20、21:20、隔天 00:20（UTC 10:20、13:20、16:20），週一到週五
     - cron: "20 10 * * 1-5"
+    - cron: "20 13 * * 1-5"
+    - cron: "20 16 * * 1-5"
   workflow_dispatch:   # 可在 Actions 頁面手動執行
 
 permissions:
@@ -16,11 +20,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40   # 交易所沒回應時會等久一點再重試
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
