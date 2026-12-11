@@ -62,20 +62,20 @@
     "NextLimitDown"
    ],
    "sample": {
-    "Date": "1151210",
+    "Date": "1151211",
     "SecuritiesCompanyCode": "00411A",
     "CompanyName": "主動統一前沿科技",
-    "Close": "8.94",
-    "Change": "0.00",
-    "Open": "9.07",
-    "High": "9.08",
-    "Low": "8.83",
-    "TradingShares": "3232000",
-    "TransactionAmount": "28868830",
-    "TransactionNumber": "317",
-    "LatestBidPrice": "8.93",
-    "LatesAskPrice": "8.94",
-    "Capitals": "475076000",
+    "Close": "8.57",
+    "Change": "-0.37",
+    "Open": "8.70",
+    "High": "8.70",
+    "Low": "8.53",
+    "TradingShares": "5283000",
+    "TransactionAmount": "45239200",
+    "TransactionNumber": "409",
+    "LatestBidPrice": "8.57",
+    "LatesAskPrice": "8.58",
+    "Capitals": "479076000",
     "NextLimitUp": "99999.95",
     "NextLimitDown": "0.01"
    }
@@ -163,55 +163,12 @@
     "UnderlyingStockClosePrice": "2365",
     "UnderlyingStock PriceChange": "85.00"
    }
-  },
-  "https://www.tpex.org.tw/www/zh-tw/afterTrading/otc": {
-   "stat": "ok",
-   "tables": [
-    {
-     "title": "上櫃股票每日收盤行情(不含定價)",
-     "fields": [
-      "代號",
-      "名稱",
-      "收盤 ",
-      "漲跌",
-      "開盤 ",
-      "最高 ",
-      "最低",
-      "成交股數  ",
-      " 成交金額(元)",
-      " 成交筆數 ",
-      "最後買價",
-      "最後買量<br>(張數)",
-      "最後賣價",
-      "最後賣量<br>(張數)",
-      "發行股數 ",
-      "次日漲停價 ",
-      "次日跌停價"
-     ],
-     "rows": 13805,
-     "first": [
-      "00411A",
-      "主動統一前沿科技",
-      "8.94",
-      "0.00",
-      "9.07",
-      "9.08",
-      "8.83",
-      "3,232,000",
-      "28,868,830",
-      "317",
-      "8.93",
-      "3",
-      "8.94",
-      "8",
-      "475,076,000",
-      "99,999.95",
-      "0.01"
-     ]
-    }
-   ]
   }
  },
- "notes": [],
- "asof": "2026-12-10"
+ "notes": [
+  "上櫃權證本次未更新（上櫃權證行情日期是 2026-12-10，不是 2026-12-11，資料還沒更新，稍後再跑）"
+ ],
+ "error": "上櫃權證行情日期是 2026-12-10，不是 2026-12-11，資料還沒更新，稍後再跑",
+ "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/tw-warrant-screener/tw-warrant-screener/scripts/fetch_warrants.py\", line 523, in run_live\n    tp_rows = build_rows(\"TPEX\", fetch_basic(\"TPEX\"), fetch_tpex_quotes(asof), all_under, asof)\n                                                      ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tw-warrant-screener/tw-warrant-screener/scripts/fetch_warrants.py\", line 343, in fetch_tpex_quotes\n    check_date(rows, date, \"上櫃權證行情\")\n  File \"/home/runner/work/tw-warrant-screener/tw-warrant-screener/scripts/fetch_warrants.py\", line 302, in check_date\n    raise RuntimeError(f\"{what}日期是 {got}，不是 {date}，資料還沒更新，稍後再跑\")\nRuntimeError: 上櫃權證行情日期是 2026-12-10，不是 2026-12-11，資料還沒更新，稍後再跑\n",
+ "asof": "2026-12-11"
 }
