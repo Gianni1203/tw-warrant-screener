@@ -81,7 +81,7 @@
    }
   },
   "/mopsfin_t187ap37_O": {
-   "rows": 14906,
+   "rows": 14981,
    "keys": [
     "出表日期",
     "權證代號",
@@ -105,7 +105,7 @@
     "備註"
    ],
    "sample": {
-    "出表日期": "1151210",
+    "出表日期": "1151211",
     "權證代號": "700019",
     "權證簡稱": "宏捷科統一5C購01",
     "權證類型": "認購",
@@ -128,7 +128,7 @@
    }
   },
   "/tpex_warrant_daily_quts": {
-   "rows": 12782,
+   "rows": 12723,
    "keys": [
     "Date",
     "Code",
@@ -147,7 +147,7 @@
     "UnderlyingStock PriceChange"
    ],
    "sample": {
-    "Date": "1151210",
+    "Date": "1151211",
     "Code": "72572U",
     "Name": "精測群益62售01",
     "Open": "",
@@ -160,15 +160,58 @@
     "TradeValue": "0",
     "UnderlyingStockCode": "6510",
     "UnderlyingStock": "精測",
-    "UnderlyingStockClosePrice": "2365",
-    "UnderlyingStock PriceChange": "85.00"
+    "UnderlyingStockClosePrice": "2130",
+    "UnderlyingStock PriceChange": "235.00"
    }
+  },
+  "https://www.tpex.org.tw/www/zh-tw/afterTrading/otc": {
+   "stat": "ok",
+   "tables": [
+    {
+     "title": "上櫃股票每日收盤行情(不含定價)",
+     "fields": [
+      "代號",
+      "名稱",
+      "收盤 ",
+      "漲跌",
+      "開盤 ",
+      "最高 ",
+      "最低",
+      "成交股數  ",
+      " 成交金額(元)",
+      " 成交筆數 ",
+      "最後買價",
+      "最後買量<br>(張數)",
+      "最後賣價",
+      "最後賣量<br>(張數)",
+      "發行股數 ",
+      "次日漲停價 ",
+      "次日跌停價"
+     ],
+     "rows": 13746,
+     "first": [
+      "00411A",
+      "主動統一前沿科技",
+      "8.57",
+      "-0.37",
+      "8.70",
+      "8.70",
+      "8.53",
+      "5,283,000",
+      "45,239,200",
+      "409",
+      "8.57",
+      "372",
+      "8.58",
+      "39",
+      "479,076,000",
+      "99,999.95",
+      "0.01"
+     ]
+    }
+   ]
   }
  },
- "notes": [
-  "上櫃權證本次未更新（上櫃權證行情日期是 2026-12-10，不是 2026-12-11，資料還沒更新，稍後再跑）"
- ],
- "error": "上櫃權證行情日期是 2026-12-10，不是 2026-12-11，資料還沒更新，稍後再跑",
- "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/tw-warrant-screener/tw-warrant-screener/scripts/fetch_warrants.py\", line 523, in run_live\n    tp_rows = build_rows(\"TPEX\", fetch_basic(\"TPEX\"), fetch_tpex_quotes(asof), all_under, asof)\n                                                      ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tw-warrant-screener/tw-warrant-screener/scripts/fetch_warrants.py\", line 343, in fetch_tpex_quotes\n    check_date(rows, date, \"上櫃權證行情\")\n  File \"/home/runner/work/tw-warrant-screener/tw-warrant-screener/scripts/fetch_warrants.py\", line 302, in check_date\n    raise RuntimeError(f\"{what}日期是 {got}，不是 {date}，資料還沒更新，稍後再跑\")\nRuntimeError: 上櫃權證行情日期是 2026-12-10，不是 2026-12-11，資料還沒更新，稍後再跑\n",
+ "notes": [],
  "asof": "2026-12-11"
 }
