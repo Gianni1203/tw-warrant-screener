@@ -62,26 +62,26 @@
     "NextLimitDown"
    ],
    "sample": {
-    "Date": "1151223",
+    "Date": "1151224",
     "SecuritiesCompanyCode": "00411A",
     "CompanyName": "主動統一前沿科技",
-    "Close": "9.50",
-    "Change": "-0.18",
-    "Open": "9.68",
-    "High": "9.69",
-    "Low": "9.50",
-    "TradingShares": "8191000",
-    "TransactionAmount": "78622890",
-    "TransactionNumber": "532",
-    "LatestBidPrice": "9.50",
-    "LatesAskPrice": "9.52",
-    "Capitals": "477576000",
+    "Close": "9.81",
+    "Change": "+0.31",
+    "Open": "9.72",
+    "High": "9.82",
+    "Low": "9.71",
+    "TradingShares": "7317000",
+    "TransactionAmount": "71672570",
+    "TransactionNumber": "584",
+    "LatestBidPrice": "9.81",
+    "LatesAskPrice": "9.82",
+    "Capitals": "477076000",
     "NextLimitUp": "99999.95",
     "NextLimitDown": "0.01"
    }
   },
   "/mopsfin_t187ap37_O": {
-   "rows": 15583,
+   "rows": 15628,
    "keys": [
     "出表日期",
     "權證代號",
@@ -105,7 +105,7 @@
     "備註"
    ],
    "sample": {
-    "出表日期": "1151223",
+    "出表日期": "1151224",
     "權證代號": "700019",
     "權證簡稱": "宏捷科統一5C購01",
     "權證類型": "認購",
@@ -128,7 +128,7 @@
    }
   },
   "/tpex_warrant_daily_quts": {
-   "rows": 12794,
+   "rows": 12752,
    "keys": [
     "Date",
     "Code",
@@ -147,21 +147,21 @@
     "UnderlyingStock PriceChange"
    ],
    "sample": {
-    "Date": "1151223",
+    "Date": "1151224",
     "Code": "72572U",
     "Name": "精測群益62售01",
-    "Open": "0.10",
-    "High": "0.10",
-    "Low": "0.10",
-    "Close": "0.10",
-    "Change": "0.01",
-    "TradeVol.": "4000",
-    "No.OfTransactions": "1",
-    "TradeValue": "400",
+    "Open": "0.20",
+    "High": "0.23",
+    "Low": "0.20",
+    "Close": "0.23",
+    "Change": "0.13",
+    "TradeVol.": "730000",
+    "No.OfTransactions": "3",
+    "TradeValue": "159900",
     "UnderlyingStockCode": "6510",
     "UnderlyingStock": "精測",
-    "UnderlyingStockClosePrice": "1715",
-    "UnderlyingStock PriceChange": "190.00"
+    "UnderlyingStockClosePrice": "1675",
+    "UnderlyingStock PriceChange": "40.00"
    }
   },
   "https://www.tpex.org.tw/www/zh-tw/afterTrading/otc": {
@@ -188,23 +188,23 @@
       "次日漲停價 ",
       "次日跌停價"
      ],
-     "rows": 13818,
+     "rows": 13776,
      "first": [
       "00411A",
       "主動統一前沿科技",
-      "9.50",
-      "-0.18",
-      "9.68",
-      "9.69",
-      "9.50",
-      "8,191,000",
-      "78,622,890",
-      "532",
-      "9.50",
-      "391",
-      "9.52",
-      "9",
-      "477,576,000",
+      "9.81",
+      "+0.31",
+      "9.72",
+      "9.82",
+      "9.71",
+      "7,317,000",
+      "71,672,570",
+      "584",
+      "9.81",
+      "224",
+      "9.82",
+      "334",
+      "477,076,000",
       "99,999.95",
       "0.01"
      ]
@@ -213,5 +213,5 @@
   }
  },
  "notes": [],
- "asof": "2026-12-23"
+ "asof": "2026-12-24"
 }
